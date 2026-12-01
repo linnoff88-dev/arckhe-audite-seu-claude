@@ -1,6 +1,6 @@
 # audite-seu-claude
 
-[![audite-seu-claude](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-audite-seu-claude/guia/)
+[![audite-seu-claude](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-audite-seu-claude/guia/index.html)
 
 **🇧🇷 Português · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
