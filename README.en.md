@@ -1,12 +1,12 @@
 ﻿# audite-seu-claude
 
-[![audite-seu-claude](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![audite-seu-claude](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-audite-seu-claude/
 
 ðŸ‡§ðŸ‡· [Português](README.md) Â· **ðŸ‡ºðŸ‡¸ English** Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)
 
 ## ðŸ“– User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-audite-seu-claude/
 
 ## What it is
 
@@ -21,9 +21,9 @@ Anthropic published the [Prompting Claude Fable 5.2](https://platform.claude.com
 ## Quick start
 
 ```bash
-git clone https://github.com/linnoff88-dev/audite-seu-claude.git ~/audite-seu-claude
+git clone https://github.com/linnoff88-dev/arckhe-audite-seu-claude.git ~/audite-seu-claude
 cd ~/meu-projeto
-python3 ~/audite-seu-claude/varrer.py . --home --html relatorio.html --saida-json relatorio.json
+python3 ~/arckhe-audite-seu-claude/varrer.py . --home --html relatorio.html --saida-json relatorio.json
 # open relatorio.html, select what to approve, click "gerar correcoes.md"
 # in Claude Code: "aplique o correcoes.md"
 ```
@@ -56,16 +56,16 @@ python3 ~/audite-seu-claude/varrer.py . --home --html relatorio.html --saida-jso
 |---|---|
 | `varrer.py` | The auditor. Options: `--home`, `--html`, `--saida-json`, `--json`, `--uso DIAS`, `--anonimo`, `--fundo N`, `--estrito` (CI), `--correcoes IDs --de relatorio.json`. |
 | `blocos/` | Ready-to-paste text for `CLAUDE.md`: `terminar-tarefa.md`, `avisar-progresso.md`, `relatorio-claro.md` (translations of the official texts, with the cost measured by Anthropic), and `aprovacoes.md` (template with a list of named actions). Originals in `blocos/en/`. More in `biblioteca-skills.md`: how to keep the skills you donâ€™t use every day. |
-| `skill/audite-seu-claude/` | Skill for Claude Code: audits, waits for your approval, and applies `correcoes.md`. Copy it to `~/.claude/skills/`. |
+| `skill/arckhe-audite-seu-claude/` | Skill for Claude Code: audits, waits for your approval, and applies `correcoes.md`. Copy it to `~/.claude/skills/`. |
 | `tests/` | 19 tests with no network access: `python3 -m unittest discover tests`. |
 
 ## The process, start to finish
 
 | # | Step | Command | Who |
 |---|---|---|---|
-| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/audite-seu-claude.git ~/audite-seu-claude` | ðŸ§  you |
+| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/arckhe-audite-seu-claude.git ~/audite-seu-claude` | ðŸ§  you |
 | 2 | Set Fable 5.2 to `high` for long tasks | `/effort high` (or `--effort high` in bots) | ðŸ§  you |
-| 3 | Audit | `python3 ~/audite-seu-claude/varrer.py . --home --html relatorio.html --saida-json relatorio.json` | âš™ï¸ script |
+| 3 | Audit | `python3 ~/arckhe-audite-seu-claude/varrer.py . --home --html relatorio.html --saida-json relatorio.json` | âš™ï¸ script |
 | 4 | Read the report and select what to approve | open `relatorio.html` â†’ â€œgerar correcoes.mdâ€ and move the downloaded file to the project folder (or `varrer.py --correcoes A001,A004 --de relatorio.json --saida correcoes.md`) | ðŸ§  you |
 | 5 | Apply only what was approved | in Claude Code: â€œaplique o correcoes.mdâ€ | ðŸ¤– Claude |
 | 6 | Check | run step 3 again and compare | âš™ï¸ script |

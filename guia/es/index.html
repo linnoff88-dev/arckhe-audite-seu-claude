@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>audite-seu-claude ê¢â¬â audita tu Claude Code para Fable 5.2</title>
 <meta name="description" content="Kit libre que lee tu Claude Code y encuentra instrucciones escritas para modelos anteriores que dificultan el uso de Fable 5.2. Informe con grêÂ¡ficos y correcciones aprobadas.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-audite-seu-claude/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-audite-seu-claude/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-audite-seu-claude/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -119,7 +120,7 @@
     <a class="sec" href="#exemplos">Ejemplos</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">ê°Å¸Åâ¢</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/audite-seu-claude" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-audite-seu-claude" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -132,10 +133,10 @@
       <p class="lead">El prompt que funcionaba con el modelo anterior puede ser un obstêÂ¡culo ahora. Encuentra las lêÂ­neas antiguas en 5 segundos, con informe y grêÂ¡ficos.</p>
       <div class="cta">
         <a class="btn" href="#guia">Empezar la guêÂ­a</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/audite-seu-claude" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-audite-seu-claude" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Banner: Audita tu Claude, listo para Fable 5.2"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: Audita tu Claude, listo para Fable 5.2"></figure>
   </div>
 </header>
 
@@ -156,7 +157,7 @@
   <span class="chip">QuêÂ© es</span>
   <h2>La herencia invisible, encontrada lêÂ­nea por lêÂ­nea</h2>
   <p class="sub">Anthropic publicêÂ³ 10 puntos de atenciêÂ³n para Fable 5.2. Sigue las instrucciones al pie de la letra, por lo que las reglas antiguas producen efectos distintos. El kit convierte esos 10 puntos en comprobaciones automêÂ¡ticas.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Puntos auditados: rechazos, esfuerzo, subagentes, cautela acumulada, informe con grêÂ¡ficos, correcciones aprobadas" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Puntos auditados: rechazos, esfuerzo, subagentes, cautela acumulada, informe con grêÂ¡ficos, correcciones aprobadas" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>ê°Å¸âÂ Encuentra lo que bloquea</h3><p>Peticiones de razonamiento en el texto (pueden provocar un rechazo), êÂ«piensa menosêÂ», presupuesto de tokens, orden de delegar siempre, êÂ«nuncaêÂ» sin motivo, estilo rêÂ­gido, esfuerzo antiguo.</p></div>
     <div class="card"><h3>ê°Å¸âÅ  Muestra el peso</h3><p>GrêÂ¡ficos por punto, por archivo y el peso del texto que entra en cada sesiêÂ³n: CLAUDE.md, êÂ­ndice de memoria y descripciones de skills. TambiêÂ©n seêÂ±ala skills repetidas y memorias antiguas.</p></div>
@@ -236,7 +237,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Descarga el kit</h3>
     <p>Una carpeta, un archivo principal.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/audite-seu-claude.git</span> ~/audite-seu-claude</pre>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-audite-seu-claude.git</span> ~/audite-seu-claude</pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
@@ -249,14 +250,14 @@
     <h3>Ejecuta la auditorêÂ­a</h3>
     <p>Desde la carpeta del proyecto. <code>--home</code> tambiêÂ©n lee tu <code>~/.claude</code> (CLAUDE.md global, skills, memorias, plugins).</p>
 <pre><span class="k">cd</span> ~/meu-projeto
-<span class="k">python3</span> ~/audite-seu-claude/varrer.py . --home --html relatorio.html --saida-json relatorio.json
+<span class="k">python3</span> ~/arckhe-audite-seu-claude/varrer.py . --home --html relatorio.html --saida-json relatorio.json
 <span class="c"># en el terminal: total de hallazgos, por punto y por gravedad</span></pre>
   </div></div>
 
   <div class="step"><div class="b">4</div><div>
     <h3>Abre el informe y marca lo que apruebas</h3>
     <p>Cada sugerencia tiene un ID (A001, A002ê¢â¬Â¦). Filtra por capa ê¢â¬â <b>Fable 5.2</b> (las lêÂ­neas que cambian el comportamiento del modelo) o <b>volumen</b> (peso del contexto, skills repetidas o sin uso, memorias antiguas) ê¢â¬â o por gravedad. Haz clic en <b>generar correcoes.md</b>: el navegador descarga el archivo y muestra el texto en pantalla. <b>Mueve el archivo a la carpeta del proyecto.</b> TambiêÂ©n puedes generarlo directamente ahêÂ­ desde el terminal, con los ID:</p>
-<pre><span class="k">python3</span> ~/audite-seu-claude/varrer.py --correcoes A001,A004,A007 --de relatorio.json --saida correcoes.md</pre>
+<pre><span class="k">python3</span> ~/arckhe-audite-seu-claude/varrer.py --correcoes A001,A004,A007 --de relatorio.json --saida correcoes.md</pre>
   </div></div>
 
   <div class="step"><div class="b">5</div><div>
@@ -269,8 +270,8 @@
   <div class="step"><div class="b">6</div><div>
     <h3>Vuelve a ejecutarla y compara</h3>
     <p>Los hallazgos aplicados desaparecen. Luego ejecuta tu tarea mêÂ¡s larga y observa dêÂ³nde se detiene, se queda en silencio o delega demasiado. Para cada sêÂ­ntoma, pega el bloque adecuado de <code>blocos/</code>, uno cada vez.</p>
-<pre><span class="k">python3</span> ~/audite-seu-claude/varrer.py . --home
-<span class="k">cat</span> ~/audite-seu-claude/blocos/terminar-tarefa.md <span class="c"># si se detiene a mitad</span></pre>
+<pre><span class="k">python3</span> ~/arckhe-audite-seu-claude/varrer.py . --home
+<span class="k">cat</span> ~/arckhe-audite-seu-claude/blocos/terminar-tarefa.md <span class="c"># si se detiene a mitad</span></pre>
 <p>Ejecuta tambiêÂ©n el auditor oficial de Claude Code (versiêÂ³n 2.1.283 o posterior). Detecta lo que este kit no busca: archivos o comandos mencionados que ya no existen y reglas que se contradicen entre archivos. Este kit cubre lo que el auditor no lee: memorias, textos de plugins, prompts dentro de scripts y bots, el nivel de esfuerzo en <code>settings.json</code> y el peso de las skills. Usa ambos.</p>
 <pre><span class="c"># en Claude Code</span>
 <span class="s">/doctor prompt-audit</span></pre>
@@ -279,9 +280,9 @@
   <div class="step"><div class="b">7</div><div>
     <h3>Opcional: la skill y el CI</h3>
     <p>La skill realiza los pasos 3 a 6 mediante Claude Code. <code>--uso 30</code> lee los registros de tus sesiones (<code>~/.claude/projects/*.jsonl</code>, locales) y marca las skills que no hayas usado en 30 dêÂ­as. <code>--estrito</code> hace fallar el CI si hay algêÂºn hallazgo de gravedad alta.</p>
-<pre><span class="k">cp -r</span> ~/audite-seu-claude/skill/audite-seu-claude ~/.claude/skills/
-<span class="k">python3</span> ~/audite-seu-claude/varrer.py . --home --uso 30
-<span class="k">python3</span> ~/audite-seu-claude/varrer.py . --estrito  <span class="c"># sale con 1 si hay algo de gravedad "alta"</span></pre>
+<pre><span class="k">cp -r</span> ~/arckhe-audite-seu-claude/skill/audite-seu-claude ~/.claude/skills/
+<span class="k">python3</span> ~/arckhe-audite-seu-claude/varrer.py . --home --uso 30
+<span class="k">python3</span> ~/arckhe-audite-seu-claude/varrer.py . --estrito  <span class="c"># sale con 1 si hay algo de gravedad "alta"</span></pre>
   </div></div>
 </div></section>
 
@@ -302,7 +303,7 @@
   <p class="sub">La propia Anthropic dice que no es necesario eliminar todas las instrucciones antiguas. Prueba cada cambio en una tarea real.</p>
   <div class="phase"><div class="tag">Protegida</div><div class="d"><strong>La regla de seguridad se conserva</strong><span>Los êÂ«nuncaêÂ» relacionados con API, crêÂ©dito, borrar, publicar o contraseêÂ±as aparecen como protegidos: la sugerencia es darles alcance y motivo, nunca borrarlos.</span></div></div>
   <div class="phase"><div class="tag">Plugin</div><div class="d"><strong>No edites archivos de plugins</strong><span>La actualizaciêÂ³n deshace el cambio. Escribe en el CLAUDE.md global que esa regla no se aplica o desactiva el plugin.</span></div></div>
-  <div class="phase"><div class="tag">Consejo</div><div class="d"><strong>Biblioteca de skills: guêÂ¡rdalas, no las borres</strong><span>Las skills que usas poco van a una carpeta fuera de <code>~/.claude/skills</code>, con un <code>INDICE.md</code> (nombre, para quêÂ© sirve, palabras de bêÂºsqueda). Una lêÂ­nea en el CLAUDE.md global le indica a Claude que busque allêÂ­ cuando pidas una skill que no estêÂ¡ cargada. Antes, comprueba si otra skill, script o timer la invoca. En la mêÂ¡quina del autor: 148 ê¢â â 107 skills cargadas y de 13,7 mil ê¢â â 9,6 mil tokens de descripciêÂ³n por sesiêÂ³n. Paso a paso: <a href="https://github.com/linnoff88-dev/audite-seu-claude/blob/main/blocos/biblioteca-skills.md" target="_blank" rel="noopener">blocos/biblioteca-skills.md</a>.</span></div></div>
+  <div class="phase"><div class="tag">Consejo</div><div class="d"><strong>Biblioteca de skills: guêÂ¡rdalas, no las borres</strong><span>Las skills que usas poco van a una carpeta fuera de <code>~/.claude/skills</code>, con un <code>INDICE.md</code> (nombre, para quêÂ© sirve, palabras de bêÂºsqueda). Una lêÂ­nea en el CLAUDE.md global le indica a Claude que busque allêÂ­ cuando pidas una skill que no estêÂ¡ cargada. Antes, comprueba si otra skill, script o timer la invoca. En la mêÂ¡quina del autor: 148 ê¢â â 107 skills cargadas y de 13,7 mil ê¢â â 9,6 mil tokens de descripciêÂ³n por sesiêÂ³n. Paso a paso: <a href="https://github.com/linnoff88-dev/arckhe-audite-seu-claude/blob/main/blocos/biblioteca-skills.md" target="_blank" rel="noopener">blocos/biblioteca-skills.md</a>.</span></div></div>
   <div class="phase"><div class="tag">Oficial</div><div class="d"><strong>Dos bloques ya vienen en Claude Code</strong><span>Las pruebas publicadas en la versiêÂ³n 2.1.322 muestran que, con Fable 5.2, Claude Code ya activa automêÂ¡ticamente el texto para terminar la tarea y el recordatorio cuando se queda callado. En ese caso, no pegues <code>terminar-tarefa.md</code> ni <code>avisar-progresso.md</code>: sirven para quienes llaman al modelo mediante la API o con un programa propio.</span></div></div>
   <div class="phase"><div class="tag">Costo</div><div class="d"><strong>Los bloques cuestan tokens</strong><span>Terminar la tarea: +~30% de salida. Avisar del progreso: +~20%. PêÂ©galos solo si observas el sêÂ­ntoma.</span></div></div>
   <div class="phase"><div class="tag">v1.0</div><div class="d"><strong>Hoy</strong><span>19 reglas en la capa Fable 5.2, 8 en la capa de volumen, informe HTML, correcoes.md, 4 bloques, skill, 19 pruebas.</span></div></div>
@@ -313,7 +314,7 @@
   <div class="wrap">
     <div class="pill">Python 3 êÂ· stdlib</div><div class="pill">Claude Code</div><div class="pill">Fable 5.2</div>
     <p style="margin-top:18px">audite-seu-claude êÂ· kit libre, MIT êÂ·
-      <a href="https://github.com/linnoff88-dev/audite-seu-claude">linnoff88-dev/audite-seu-claude</a> êÂ·
+      <a href="https://github.com/linnoff88-dev/arckhe-audite-seu-claude">linnoff88-dev/audite-seu-claude</a> êÂ·
       <a href="https://ARCKHê AI">ARCKHê AI</a></p>
   </div>
 </footer>

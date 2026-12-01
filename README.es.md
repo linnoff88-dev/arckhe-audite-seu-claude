@@ -1,12 +1,12 @@
 ï»¿# audite-seu-claude
 
-[![audite-seu-claude](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![audite-seu-claude](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-audite-seu-claude/
 
 ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· **ê°Å¸â¡Âªê°Å¸â¡Â¸ EspaêÂ±ol**
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-audite-seu-claude/
 
 ## QuêÂ© es
 
@@ -21,9 +21,9 @@ Anthropic publicêÂ³ la pêÂ¡gina [Prompting Claude Fable 5.2](https://p
 ## Inicio rêÂ¡pido
 
 ```bash
-git clone https://github.com/linnoff88-dev/audite-seu-claude.git ~/audite-seu-claude
+git clone https://github.com/linnoff88-dev/arckhe-audite-seu-claude.git ~/audite-seu-claude
 cd ~/meu-projeto
-python3 ~/audite-seu-claude/varrer.py . --home --html relatorio.html --saida-json relatorio.json
+python3 ~/arckhe-audite-seu-claude/varrer.py . --home --html relatorio.html --saida-json relatorio.json
 # abre relatorio.html, marca lo que apruebas, haz clic en "gerar correcoes.md"
 # en Claude Code: "aplique o correcoes.md"
 ```
@@ -56,16 +56,16 @@ python3 ~/audite-seu-claude/varrer.py . --home --html relatorio.html --saida-jso
 |---|---|
 | `varrer.py` | El auditor. Opciones: `--home`, `--html`, `--saida-json`, `--json`, `--uso DIAS`, `--anonimo`, `--fundo N`, `--estrito` (CI), `--correcoes IDs --de relatorio.json`. |
 | `blocos/` | Textos listos para pegar en `CLAUDE.md`: `terminar-tarefa.md`, `avisar-progresso.md`, `relatorio-claro.md` (traducciones de los textos oficiales, con el costo medido por Anthropic) y `aprovacoes.md` (modelo con la lista de acciones nombradas). Originales en `blocos/en/`. MêÂ¡s informaciêÂ³n en `biblioteca-skills.md`: cêÂ³mo guardar las skills que no usas todos los dêÂ­as. |
-| `skill/audite-seu-claude/` | Skill para Claude Code: audita, espera tu aprobaciêÂ³n y aplica el `correcoes.md`. Copia a `~/.claude/skills/`. |
+| `skill/arckhe-audite-seu-claude/` | Skill para Claude Code: audita, espera tu aprobaciêÂ³n y aplica el `correcoes.md`. Copia a `~/.claude/skills/`. |
 | `tests/` | 19 pruebas sin red: `python3 -m unittest discover tests`. |
 
 ## El proceso de principio a fin
 
 | # | Paso | Comando | QuiêÂ©n |
 |---|---|---|---|
-| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/audite-seu-claude.git ~/audite-seu-claude` | ê°Å¸Â§Â  têÂº |
+| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/arckhe-audite-seu-claude.git ~/audite-seu-claude` | ê°Å¸Â§Â  têÂº |
 | 2 | Poner Fable 5.2 en `high` para las tareas largas | `/effort high` (o `--effort high` en los robots) | ê°Å¸Â§Â  têÂº |
-| 3 | Auditar | `python3 ~/audite-seu-claude/varrer.py . --home --html relatorio.html --saida-json relatorio.json` | ê¢Å¡â¢ê¯Â¸Â script |
+| 3 | Auditar | `python3 ~/arckhe-audite-seu-claude/varrer.py . --home --html relatorio.html --saida-json relatorio.json` | ê¢Å¡â¢ê¯Â¸Â script |
 | 4 | Leer el informe y marcar lo que apruebas | abrir `relatorio.html` ê¢â â êÂ«gerar correcoes.mdêÂ» y mover el archivo descargado a la carpeta del proyecto (o `varrer.py --correcoes A001,A004 --de relatorio.json --saida correcoes.md`) | ê°Å¸Â§Â  têÂº |
 | 5 | Aplicar solo lo aprobado | en Claude Code: êÂ«aplique o correcoes.mdêÂ» | ê°Å¸Â¤â Claude |
 | 6 | Revisar | ejecutar de nuevo el paso 3 y comparar | ê¢Å¡â¢ê¯Â¸Â script |

@@ -648,8 +648,8 @@ def relatorio_html(au):
     return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Relatório Fable 5.2</title>
 <style>
-:root{{--bg:#0c0c10;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;--sky:#38bdf8;--red:#E0736F;--warm:#F2B45C}}
-@media (prefers-color-scheme: light){{:root{{--bg:#f6f7f9;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#a16207;--sky:#0369a1;--red:#b42318;--warm:#b45309}}}}
+:root{{--bg:#0a0a14;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#FACC15;--sky:#697B93;--red:#E0736F;--warm:#F2B45C}}
+@media (prefers-color-scheme: light){{:root{{--bg:#0a0a14;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#AA85B1;--sky:#697B93;--red:#b42318;--warm:#b45309}}}}
 *{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--txt);font:15px/1.55 Inter,system-ui,sans-serif}}
 main{{max-width:1100px;margin:0 auto;padding:24px 16px 64px}}h1,h2{{font-family:Sora,Inter,system-ui,sans-serif;line-height:1.2}}
 h1{{font-size:28px;margin:0 0 4px}}h1 b{{color:var(--amb)}}.mut{{color:var(--mut)}}
