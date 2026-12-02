@@ -7,7 +7,7 @@ Kit que audita o Claude Code para o Fable 5.2: `varrer.py` (stdlib, sêÂ³ le
 - Regras e nêÂºmeros vêÂªm sêÂ³ da pêÂ¡gina oficial "Prompting Claude Fable 5.2" (lida em 11/11/2026). NêÂ£o citar vêÂ­deo, canal ou autor de terceiros.
 - Regra nova = regex em `REGRAS` + caso em `tests/fixtures/sujo` + garantia de zero em `tests/fixtures/limpo`.
 - Exemplos publicados: `--anonimo`, sem nomes de pastas privadas.
-- TraduêÂ§êÂ£o (blocos, guia, README): `ARCKHê-traduz`.
+- TraduêÂ§êÂ£o (blocos, guia, README): `ARCKHÉ-traduz`.
 - Autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>`.
 - Testes sem rede: `python3 -m unittest discover tests`.
 
