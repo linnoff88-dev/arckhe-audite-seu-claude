@@ -1,12 +1,12 @@
 # audite-seu-claude
 
-[![audite-seu-claude](guia/assets/banner-es.jpg)](https://inematds.github.io/audite-seu-claude/guia/es/)
+[![audite-seu-claude](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-audite-seu-claude/guia/es/)
 
 🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · **🇪🇸 Español**
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/audite-seu-claude/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-audite-seu-claude/guia/es/**
 
 ## Qué es
 
